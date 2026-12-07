@@ -1,0 +1,43 @@
+{
+  "name": "portfolio",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "github:sync": "node --env-file-if-exists=.env scripts/fetch-github.ts",
+    "dev": "npm run github:sync && nuxt dev",
+    "generate": "npm run github:sync && nuxt generate",
+    "preview": "npx serve .output/public",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "typecheck": "nuxt typecheck",
+    "postinstall": "nuxt prepare"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@nuxt/eslint": "^1.17.0",
+    "@nuxt/fonts": "^1.2.2",
+    "@nuxtjs/color-mode": "^4.2.0",
+    "@nuxtjs/sitemap": "^9.3.0",
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.47",
+    "vue-router": "^5.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "eslint": "^10.16.0",
+    "prettier": "^3.10.2",
+    "typescript": "~6.0.3",
+    "vue-tsc": "^3.4.1"
+  },
+  "overrides": {
+    "tar": "^8.1.4",
+    "readdir-glob": {
+      "minimatch": "^11.0.10"
+    }
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

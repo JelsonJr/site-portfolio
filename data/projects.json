@@ -1,0 +1,39 @@
+{
+  "featured": [
+    {
+      "repo": "caderno-de-compras",
+      "title": "Caderno de Compras",
+      "episode": 1,
+      "label": "Em produção",
+      "summary": "Links de compras espalhados em conversas e abas dificultavam comparar opções. O app reúne ofertas e destaca a mais barata pelo custo total.",
+      "stack": ["Node.js", "TypeScript", "Fastify", "MySQL", "htmx"],
+      "slug": "caderno-de-compras"
+    },
+    {
+      "repo": "encurtador-de-link",
+      "title": "Encurtador de Link",
+      "episode": 2,
+      "label": "Serverless",
+      "summary": "API serverless que encurta e redireciona URLs, com infraestrutura como código e deploy direto na AWS.",
+      "stack": ["Node.js", "AWS Lambda", "API Gateway", "MongoDB"],
+      "slug": "encurtador-de-link"
+    },
+    {
+      "repo": "OperacaoRetrolaser",
+      "title": "Operação Retrolaser",
+      "episode": 3,
+      "label": "Desktop · Java 2D",
+      "summary": "Jogo desktop com game loop próprio, campo de visão por raycasting e iluminação dinâmica. Instaladores para Windows e Linux.",
+      "stack": ["Java", "Java 2D"],
+      "slug": "operacao-retrolaser"
+    }
+  ],
+  "private": [
+    {
+      "title": "Farmácia Escola — UEPG",
+      "summary": "Sistema de pedidos e controle de estoque da farmácia de manipulação da universidade, criado do zero.",
+      "stack": ["Java", "Spring Boot", "React", "TypeScript", "PostgreSQL", "Docker"],
+      "slug": "farmacia-escola"
+    }
+  ]
+}
