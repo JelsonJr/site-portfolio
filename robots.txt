@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /200.html
+
+Sitemap: https://jelsonrodrigues.com.br/sitemap.xml

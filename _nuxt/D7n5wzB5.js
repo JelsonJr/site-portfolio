@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{i as e,o as t,t as n}from"./DN_BSRcq.js";import{I as r,N as i,Q as a,R as o,U as s,V as c,d as l,et as u,z as d}from"#entry";var f={class:`site`},p={class:`skip-link`,href:`#conteudo`},m={id:`conteudo`,class:`site__main`,tabindex:`-1`},h=d({__name:`default`,setup(d){return t(),(t,d)=>(c(),r(`div`,f,[i(`a`,p,u(a(l).skipLink),1),o(e),i(`main`,m,[s(t.$slots,`default`)]),o(n)]))}});export{h as default};
