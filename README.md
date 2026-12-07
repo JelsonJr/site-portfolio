@@ -1,7 +1,5 @@
 # Jelson Rodrigues — portfólio
 
-[![Deploy](https://github.com/JelsonJr/portfolio/actions/workflows/deploy.yml/badge.svg)](https://github.com/JelsonJr/portfolio/actions/workflows/deploy.yml)
-
 Meu site pessoal: projetos, experiência profissional e serviços de desenvolvimento freelance.
 
 **[jelsonrodrigues.com.br](https://jelsonrodrigues.com.br)**
