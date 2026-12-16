@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{i as e,o as t,t as n}from"./YRSo8TBU.js";import{$ as r,B as i,F as a,H as o,L as s,M as c,R as l,Z as u,d}from"#entry";var f={class:`site`},p={class:`skip-link`,href:`#conteudo`},m={id:`conteudo`,class:`site__main`,tabindex:`-1`},h=l({__name:`default`,setup(l){return t(),(t,l)=>(i(),a(`div`,f,[c(`a`,p,r(u(d).skipLink),1),s(e),c(`main`,m,[o(t.$slots,`default`)]),s(n)]))}});export{h as default};
