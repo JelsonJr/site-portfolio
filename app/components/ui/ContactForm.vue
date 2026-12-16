@@ -11,6 +11,7 @@ const ids = {
   email: useId(),
   projectType: useId(),
   message: useId(),
+  messageHint: useId(),
   trap: useId(),
 }
 
@@ -123,12 +124,15 @@ async function handleSubmit() {
     </div>
     <div class="contact-form__field">
       <label class="contact-form__label" :for="ids.message">{{ content.fields.message }}</label>
+      <p :id="ids.messageHint" class="contact-form__hint">{{ content.messageHint }}</p>
       <textarea
         :id="ids.message"
         v-model="fields.message"
         class="contact-form__control contact-form__control--multiline"
         name="message"
-        rows="4"
+        rows="6"
+        :placeholder="content.messagePlaceholder"
+        :aria-describedby="ids.messageHint"
         required
       />
     </div>
@@ -184,9 +188,20 @@ async function handleSubmit() {
   font-weight: var(--weight-regular);
 }
 
+.contact-form__control::placeholder {
+  color: var(--color-text-muted);
+  opacity: 1;
+}
+
 .contact-form__control--multiline {
   padding-block: var(--space-3);
   resize: vertical;
+}
+
+.contact-form__hint {
+  margin-top: calc(-1 * var(--space-1));
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
 }
 
 .contact-form__status:not(:empty) {

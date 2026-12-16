@@ -105,6 +105,8 @@ export interface ContactFormContent {
     message: string
     trap: string
   }
+  messageHint: string
+  messagePlaceholder: string
   projectTypes: string[]
   submit: string
   subjectPrefix: string
@@ -156,4 +158,5 @@ export interface SeoContent {
 export interface ContactLink {
   label: string
   href: string
+  icon: IconName
 }

@@ -14,14 +14,21 @@ const { email, whatsapp, profiles } = useContactLinks()
         <div class="contact__links">
           <div v-if="email || whatsapp" class="contact__channels">
             <a v-if="email" class="contact__channel" :href="email.href">
+              <AppIcon :name="email.icon" size="sm" />
               <span class="hide-on-mobile">{{ site.email }}</span>
               <span class="show-on-mobile">{{ email.label }}</span>
             </a>
-            <a v-if="whatsapp" class="contact__channel" :href="whatsapp.href">{{ whatsapp.label }}</a>
+            <a v-if="whatsapp" class="contact__channel" :href="whatsapp.href">
+              <AppIcon :name="whatsapp.icon" size="sm" />
+              {{ whatsapp.label }}
+            </a>
           </div>
           <ul class="contact__profiles">
             <li v-for="profile in profiles" :key="profile.label">
-              <a class="contact__profile" :href="profile.href">{{ profile.label }}</a>
+              <a class="contact__profile" :href="profile.href">
+                <AppIcon :name="profile.icon" size="sm" />
+                {{ profile.label }}
+              </a>
             </li>
           </ul>
         </div>
@@ -73,6 +80,7 @@ const { email, whatsapp, profiles } = useContactLinks()
 .contact__channel {
   display: inline-flex;
   align-items: center;
+  gap: var(--space-2);
   min-height: var(--touch-target);
   font-weight: var(--weight-semibold);
 }
@@ -86,6 +94,7 @@ const { email, whatsapp, profiles } = useContactLinks()
 .contact__profile {
   display: inline-flex;
   align-items: center;
+  gap: var(--space-2);
   min-height: var(--touch-target);
 }
 

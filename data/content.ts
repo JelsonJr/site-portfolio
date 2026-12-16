@@ -184,6 +184,10 @@ export const contactSection: ContactContent = {
       message: 'Sobre o projeto',
       trap: 'Deixe este campo em branco',
     },
+    messageHint:
+      'Conte o objetivo, quem vai usar, as principais funcionalidades e, se já tiver, prazo e orçamento.',
+    messagePlaceholder:
+      'Ex.: Controlo os pedidos da loja em planilhas. Quero um sistema para os vendedores lançarem pedidos pelo celular e eu acompanhar tudo em um painel, até março.',
     projectTypes: [
       'Sistema web',
       'App mobile',
